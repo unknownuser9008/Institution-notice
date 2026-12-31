@@ -1,10 +1,12 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Institutional Holiday Notice</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -18,9 +20,13 @@
 
         <hr>
 
-        <p><strong>Date of Notice:</strong> 31 December 2026</p>
+        <p>
+            <strong>Date of Notice:</strong> 31 December 2026
+        </p>
 
-        <p><strong>Subject:</strong> Institutional Holiday on 1 January 2027</p>
+        <p>
+            <strong>Subject:</strong> Institutional Holiday on 1 January 2027
+        </p>
 
         <h2>Official Announcement</h2>
 
@@ -49,30 +55,50 @@
         </p>
 
         <div class="pdf-container">
-            <iframe
-                src="https://docs.google.com/gview?embedded=1&url=https://raw.githubusercontent.com/unknownuser9008/Institution-notice/main/Notice.pdf"
-                width="100%"
-                height="500px"
-                style="border: none;">
-            </iframe>
+
+            <object
+                data="https://raw.githubusercontent.com/unknownuser9008/Institution-notice/main/Notice.pdf"
+                type="application/pdf"
+                class="pdf-frame"
+                aria-label="Holiday Notice PDF">
+                <p class="pdf-fallback">
+                    Preview isn’t available in this browser. Use the buttons below to view or download the notice.
+                </p>
+            </object>
+
         </div>
 
-        <p>
+        <div class="pdf-options">
+
+            <a
+                href="https://docs.google.com/gview?embedded=1&url=https://raw.githubusercontent.com/unknownuser9008/Institution-notice/main/Notice.pdf"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                View PDF Notice
+
+            </a>
+
             <a
                 href="https://raw.githubusercontent.com/unknownuser9008/Institution-notice/main/Notice.pdf"
-                target="_blank">
-                View PDF Notice
+                download="Notice.pdf">
+
+                Download PDF
+
             </a>
-        </p>
+
+        </div>
 
         <hr>
 
-        <p><strong>Issued by:</strong> Institutional Administration</p>
+        <p>
+            <strong>Issued by:</strong> Institutional Administration
+        </p>
 
         <p>End of Notice</p>
 
     </main>
 
 </body>
+
 </html>
-```
